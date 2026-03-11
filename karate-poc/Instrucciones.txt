@@ -1,0 +1,33 @@
+==========================================================
+INSTRUCCIONES DE EJECUCIÓN - PROYECTO KARATE POC
+==========================================================
+
+Este proyecto contiene pruebas automatizadas para la API de PetStore 
+(https://petstore.swagger.io/) utilizando Karate DSL.
+
+REQUISITOS PREVIOS:
+1. Java JDK 11 o superior instalado.
+2. Apache Maven (descargado y descomprimido).
+
+PASOS PARA LA EJECUCIÓN:
+
+1. Configuración del Entorno (En caso de no tener Maven en el PATH):
+   Si el comando 'mvn' no es reconocido, ejecute el siguiente comando en su 
+   terminal (ajustando la ruta a su ubicación local):
+   
+   set PATH=%PATH%;"C:\Ruta\A\Su\Carpeta\apache-maven-3.9.13\bin"
+
+2. Ejecución de las Pruebas:
+   Abra una terminal en la raíz del proyecto (donde se encuentra el pom.xml) 
+   y ejecute:
+   
+   mvn clean test
+
+3. Verificación de Reportes:
+   Una vez finalizada la ejecución, los reportes detallados en HTML se 
+   generarán en la siguiente ruta:
+   target/karate-reports/karate-summary.html
+
+NOTAS:
+- El proyecto incluye una configuración en 'karate-config.js' para omitir 
+  validaciones SSL en entornos corporativos restrictivos.

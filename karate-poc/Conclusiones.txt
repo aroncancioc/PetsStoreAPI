@@ -1,0 +1,27 @@
+==========================================================
+HALLAZGOS Y CONCLUSIONES DEL EJERCICIO
+==========================================================
+
+1. CUMPLIMIENTO DE REQUERIMIENTOS:
+   Se implementó exitosamente el ciclo de vida completo de un usuario en 
+   la API de PetStore:
+   - Creación (POST): Usuario 'Alejo123' creado con éxito.
+   - Consulta (GET): Verificación de persistencia de datos iniciales.
+   - Actualización (PUT): Modificación de nombre y correo electrónico.
+   - Consulta (GET): Validación de que los cambios fueron aplicados.
+   - Eliminación (DELETE): Limpieza del registro creado.
+
+2. DESAFÍOS TÉCNICOS RESUELTOS:
+   - Configuración de Maven: Se solventó la falta de variables de entorno 
+     mediante la configuración manual del PATH en la sesión de terminal.
+   - Error de SSL (Handshake Exception): Se identificó un bloqueo por 
+     certificados en la red corporativa (PKIX path building failed). 
+     Se solucionó implementando 'karate.configure("ssl", true)' en el 
+     archivo de configuración global.
+
+3. CONCLUSIÓN GENERAL:
+   Karate DSL demostró ser una herramienta eficiente para la validación 
+   de servicios REST, permitiendo realizar aserciones (match) directas 
+   sobre el JSON de respuesta y manejar estados de flujo complejos con 
+   pocas líneas de código legible. La API de PetStore se encuentra 
+   operativa y responde correctamente a los métodos HTTP estándar.
